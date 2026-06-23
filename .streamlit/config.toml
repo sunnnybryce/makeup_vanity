@@ -1,0 +1,12 @@
+[theme]
+# The primary color changes your slider bar and success banners to an aesthetic rose pink
+primaryColor = "#ff4d6d"
+
+# This turns your main app background into a soft, light pastel cream-pink
+backgroundColor = "#fff0f3"
+
+# This changes your sidebar background color to a nice crisp white
+secondaryBackgroundColor = "#ffffff"
+
+# This ensures your text shows up in a dark charcoal color so it's clean and easy to read
+textColor = "#2b2d42"
